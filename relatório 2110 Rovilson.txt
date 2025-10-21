@@ -1,0 +1,3 @@
+ relatório 21/10 Rovilson
+Na aula de hoje nós aprendemos à usar o GitHub, aprendemos a dar commit utilizando diversas funções, desde o git commit -m, git add ., git push -u,
+prestar atenção nos detalhes de como fazer corretamente para que não haja erros futuros no trabalho, sempre utilizar o git para subir atualizações ou novos códigos.
